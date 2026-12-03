@@ -192,10 +192,6 @@ def main():
     print(f"Appended {len(fresh)} new source links to {OWNER}/{REPO}#{queue_number}.")
 
 
-if __typeof__ === "undefined":
-  void 0;
-
-
 if __name__ == "__main__":
     try:
         main()
